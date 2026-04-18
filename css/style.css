@@ -1,0 +1,699 @@
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+    color: #333;
+    h1, .display-3 {
+    font-weight: 700 !important; /* عشان يدي الثقل اللي في الصورة */
+    letter-spacing: -1px; /* بيخلي الحروف قريبة من بعضها بشكل شيك */
+}
+}
+
+/* Base Colors */
+
+header {
+  background-image:
+    linear-gradient(rgba(114, 65, 162, 0.8)),
+    url(../images/photo1.jpg);
+
+  background-size: cover;
+  background-attachment: fixed;
+  object-fit: cover;
+  background-position: center;
+}
+
+header .container {
+  /* background-color: tomato; */
+  text-align: center;
+  width: 60%;
+  margin: auto;
+}
+
+.form-control,
+.form-select {
+  padding: 12px;
+}
+
+.input-icon i {
+  left: 10px;
+  bottom: 18px;
+  color: gray;
+}
+
+.input-icon input {
+  padding-left: 35px;
+}
+
+.form-box input:focus,
+.form-box select:focus {
+  border: 3px solid var(--main-color);
+  box-shadow: none;
+}
+
+.search-btn {
+  border: none;
+  font-size: 18px;
+  background-color: var(--main-color);
+}
+
+.search-btn:hover {
+  background-color: #7e00dd;
+}
+
+.text-white-75 { color: rgba(255, 255, 255, 0.75) !important; }
+.text-white-50 { color: rgba(255, 255, 255, 0.5) !important; }
+
+/* Navbar customization to match (black text) */
+.navbar.bg-dark { background-color: white !important; }
+.navbar-brand.text-black, .nav-link.text-black { color: #000 !important; }
+.navbar-brand.fw-bold { font-size: 1.5rem; }
+.nav-link:hover, .nav-link.active {
+    color: #4a219a !important; /* اللون البنفسجي اللي في الكود بتاعك سطر 9 */
+    border-bottom: 2px solid #4a219a;
+    .nav-link {
+    font-weight: 500 !important; /* وزن متوسط للخط */
+    font-size: 1rem !important;
+}
+}
+
+/* Form Card Styles */
+.search-card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgpa(0,0,0,0.2);
+    margin-top: -50px;
+    position: relative;
+    z-index: 5;
+    transition: all 0.3s ease;
+}
+
+.form-label.text-muted.small.fw-medium {
+    font-weight: 600 !important;
+    font-size: 0.9rem !important;
+    color: #444 !important;
+}
+
+
+.border-bottom-muted {
+    width: 100%;
+    height: 1px;
+    background-color: #ddd;
+    margin-top: -3px;
+}
+
+/* The purple button */
+.btn-primary-purple {
+    background-color: #9c27b0; /* The lighter magenta/purple */
+    color: white;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary-purple:hover {
+    background-color: #7b1fa2;
+    color: white;
+}
+
+.border-divider-stats {
+    position: relative;
+    padding-bottom: 25px;
+}
+
+.border-divider-stats::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 10%;
+    width: 80%;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Mobile specific fixes (Important for exam) */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2.2rem;
+        line-height: 1.2;
+    }
+    .small-p-on-mobile {
+        font-size: 0.9rem;
+    }
+    /* The image shows a horizontal line above "Stats" */
+    .border-divider-stats::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 1px;
+        background-color: rgba(255, 255, 255, 0.1);
+    }
+}
+/* Colors */
+:root {
+    --primary-purple: #9c27b0;
+    --light-purple: #f3e5f5;
+    --orange-text: #ffb74d;
+    --dark-text: #2d3436;
+}
+
+/* Header Styling */
+.header-line {
+    height: 1px;
+    width: 60px;
+    background: linear-gradient(90deg, transparent, var(--primary-purple), transparent);
+}
+
+.premium-badge {
+    background-color: var(--light-purple);
+    color: var(--primary-purple);
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border: 1px solid #e1bee7;
+}
+
+.main-title {
+    font-size: 2.5rem;
+    color: var(--primary-purple);
+}
+
+.text-orange {
+    color: var(--orange-text) !important;
+}
+
+.subtitle {
+    max-width: 500px;
+    font-size: 1rem;
+}
+
+/* Card Styling */
+.property-card {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.property-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1) !important;
+}
+
+.property-img {
+    height: 320px;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+.property-card:hover .property-img {
+    transform: scale(1.1);
+}
+
+/* Overlays */
+.featured-badge {
+    background-color: var(--primary-purple);
+    font-weight: 400;
+    border-radius: 8px;
+}
+
+.love-btn {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.9);
+    color: var(--dark-text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.love-btn:hover {
+    background-color: white;
+    color: #e91e63;
+}
+
+.photos-badge {
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    font-size: 0.8rem;
+}
+
+/* Card Body */
+.price-text {
+    color: var(--primary-purple);
+}
+
+.stats-text {
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+.agent-img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.tour-btn {
+    background-color: var(--light-purple);
+    color: var(--primary-purple);
+    border: none;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.tour-btn:hover {
+    background-color: var(--primary-purple);
+    color: white;
+}
+/* Hero Styles */
+.hero-purple {
+    background: linear-gradient(180deg, #7b3fd3 0%, #5a26b3 100%);
+}
+
+.search-form-card {
+    max-width: 450px;
+}
+
+.btn-search {
+    background-color: #9c27b0;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.btn-search:hover {
+    background-color: #7b1fa2;
+    color: white;
+}
+
+/* Property Card V2 (New Listing) */
+.property-card-v2 {
+    transition: 0.4s;
+}
+
+.price-v2 {
+    color: #9c27b0;
+}
+
+.bg-green-custom {
+    background-color: #00c853 !important;
+}
+
+.badge-photos {
+    background: rgba(0,0,0,0.6);
+    color: white;
+}
+
+.btn-love-v2 {
+    background: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    color: #555;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.btn-schedule-v2 {
+    background-color: #f3e5f5;
+    color: #9c27b0;
+    border: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn-schedule-v2:hover {
+    background-color: #9c27b0;
+    color: white;
+}
+
+/* Stats Border Fix */
+.stats-grid .border-white-50 {
+    border-color: rgba(255,255,255,0.15) !important;
+}
+
+/* Pseudo-elements for your Exam (::before/::after) */
+.hero-purple h1::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 3px;
+    background: #9c27b0;
+    margin: 15px auto;
+    border-radius: 2px;
+}
+
+.bg-orange-drop {
+    background-color: #ff9800 !important; /* The precise orange for the badge */
+}
+
+/* Old Price (Strikethrough) fs-7 */
+.fs-7 {
+    font-size: 0.85rem;
+}
+
+/* Custom CSS to match the white love button on the new image */
+.property-card .btn-love-custom {
+    background-color: white !important; /* Overriding previous semitransparent background */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1) !important;
+}
+
+/* Final CTA: View All Properties (Button) */
+.btn-primary-magenta {
+    background-color: #9c27b0; /* The lighter magenta/purple */
+    color: white;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary-magenta:hover {
+    background-color: #7b1fa2;
+    color: white;
+    transform: translateY(-3px); /* Subtle lift on hover (As requested in assignment) */
+}
+
+.shadow-magenta {
+    box-shadow: 0 5px 20px rgba(156, 39, 176, 0.25) !important;
+}
+
+/* Mobile full-width agent button */
+@media (max-width: 768px) {
+    .w-100-mobile {
+        width: 100% !important;
+    }
+}
+/* Services Section Custom Styles */
+
+/* Gradient Lines */
+.service-line-left {
+    height: 2px;
+    width: 80px;
+    background: linear-gradient(to left, #9c27b0, transparent);
+}
+
+.service-line-right {
+    height: 2px;
+    width: 80px;
+    background: linear-gradient(to right, #9c27b0, transparent);
+}
+
+/* Badge (What We Offer) */
+.offer-badge {
+    color: #6a1b9a;
+    background-color: #f3e5f5;
+    padding: 6px 20px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    border: 1px solid #e1bee7;
+}
+
+/* Titles */
+.service-title {
+    color: #6a1b9a;
+    font-size: 2.2rem;
+}
+
+.text-orange-gradient {
+    color: #f69110; /* Orange color from image */
+}
+
+/* Service Boxes */
+.service-box {
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-bottom: 3px solid transparent;
+    color: #555;
+}
+
+.active-service {
+    background-color: #f9f6ff; /* Very light purple */
+    color: #9c27b0 !important;
+    border-bottom: 3px solid #9c27b0 !important;
+}
+
+.active-service i {
+    color: #9c27b0;
+}
+
+.inactive-service {
+    color: #5a6d7a;
+}
+
+.inactive-service i {
+    color: #5a6d7a;
+}
+
+.service-box:hover {
+    background-color: #f3e5f5;
+    color: #9c27b0;
+}
+/* Home Buying Made Simple Styles */
+
+.icon-box-simple {
+    width: 50px;
+    height: 50px;
+    background-color: #f3e5f5; /* Light purple background */
+    color: #9c27b0; /* Deep purple color */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.btn-primary-simple {
+    background-color: #8c32ff; /* The exact bright purple from image */
+    color: white;
+    border: none;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.btn-primary-simple:hover {
+    background-color: #7b1fa2;
+    color: white;
+    transform: scale(1.02);
+}
+
+.image-wrapper-simple {
+    max-width: 450px;
+}
+
+.success-card {
+    bottom: -20px;
+    left: 10px;
+    min-width: 140px;
+    border-left: 5px solid #8c32ff; /* Side accent */
+}
+
+.text-purple-simple {
+    color: #8c32ff;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    .image-wrapper-simple {
+        margin-top: 50px;
+    }
+    .success-card {
+        bottom: 20px;
+        left: 30px;
+    }
+}
+/* Carousel Controls Custom Styles */
+
+/* الأسهم الدائرية */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-image: none !important; /* Remove default Bootstrap icon */
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* اللون البنفسجي الغامق اللي ورا السهم في صورتك */
+.bg-dark-purple-icon {
+    background-color: #3f2a75 !important;
+}
+
+/* ضبط مكان الأسهم */
+.carousel-control-prev { left: -30px; }
+.carousel-control-next { right: -30px; }
+
+/* Indicators (النقط اللي تحت) */
+.carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%; /* خليناها دائرية */
+    background-color: rgba(255,255,255,0.4);
+    border: none;
+    margin: 0 6px;
+}
+
+.carousel-indicators .active {
+    background-color: #f69110 !important; /* اللون البرتقالي للنقطة النشطة */
+}
+
+/* ضبط المسافة السفلية للنقط */
+.mb-n5 {
+    margin-bottom: -60px !important;
+}
+
+/* Rating Card Hover for assignment credit */
+.rating-card:hover {
+    box-shadow: 0 20px 50px rgba(0,0,0,0.25) !important;
+}
+
+/* Agent Avatar Adjustments */
+.rating-card img {
+    border: 3px solid white;
+}
+/* FAQ Custom Styling */
+
+/* شكل السؤال وهو مقفول */
+.accordion-button {
+    background-color: white !important;
+    color: #333 !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* شكل السؤال وهو مفتوح */
+.accordion-button:not(.collapsed) {
+    background-color: white !important;
+    color: #8c32ff !important; /* اللون البنفسجي */
+}
+
+/* الأيقونة (السهم) */
+.accordion-button::after {
+    background-size: 1.2rem;
+}
+
+/* إزالة الخطوط الافتراضية للـ Bootstrap Accordion */
+.accordion-item {
+    border: none !important;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+}
+/* Contact Section Styles */
+
+.contact-card {
+    background: #f8f9fa; /* Light grey background from screenshot */
+    transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-10px);
+    background: #ffffff;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+
+/* Icon Circles with Soft Backgrounds */
+.icon-circle {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px; /* Squircle shape */
+    font-size: 1.4rem;
+    color: white;
+}
+
+.bg-blue-soft { background-color: #3f51b5; }
+.bg-indigo-soft { background-color: #5c6bc0; }
+.bg-purple-soft { background: linear-gradient(45deg, #9c27b0, #f69110); } /* Matches Visit Us icon */
+.bg-blue-dark-soft { background-color: #2b3a8c; }
+
+.text-primary-link {
+    color: #3f51b5;
+    font-size: 0.95rem;
+}
+
+.text-orange-gradient {
+    color: #f69110 !important;
+}
+/* Contact Form Custom Styles */
+
+.contact-icon-small {
+    width: 40px;
+    height: 40px;
+    background-color: #e8eaf6; /* Light indigo background */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.social-link-icon {
+    width: 35px;
+    height: 35px;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.social-link-icon:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+    color: white;
+}
+
+/* Form Inputs Styling */
+.form-control:focus, .form-select:focus {
+    background-color: #fff !important;
+    border-color: #5c6bc0 !important;
+    box-shadow: 0 0 0 0.25rem rgba(92, 107, 192, 0.1) !important;
+}
+
+.text-primary {
+    color: #5c6bc0 !important;
+}
+/* Footer Custom Styles */
+
+.footer-section {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer-social-icon {
+    width: 38px;
+    height: 38px;
+    background-color: rgba(255, 255, 255, 0.15); /* لون خلفية شفاف زي الصورة */
+    color: white;
+    border-radius: 8px; /* حواف دائرية خفيفة */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-social-icon:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    color: white;
+    transform: translateY(-3px);
+}
+
+.border-top {
+    border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
